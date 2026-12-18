@@ -1,0 +1,35 @@
+PRODUCTIFY - WEEK 1: OBJECT DISCOVERY
+====================================
+
+PART 1: WHO'S BEHIND THE PIXELS
+-------------------------------
+
+Name: Mohan Sriram Kunamsetty (GitHub: @SriRamkunamsetty)
+
+Background & Experience:
+I am a 2nd-year B.Tech student at QIS College of Engineering and Technology, Ongole. Most of my hands-on experience so far is in Full Stack Development, so I am newer to formal product and brand design. I joined Productify to build strong design fundamentals from scratch and learn how everyday physical objects are turned into cohesive digital and brand experiences.
+
+Design Interests:
+I enjoy exploring tactile industrial and hardware-inspired design—clean, functional interfaces and physical objects where every detail, material, and interaction feels deliberate.
+
+Designers, Brands & Styles I Love:
+Apple, Braun (Dieter Rams), Teenage Engineering, and Nothing for their honest materials, crisp typography, and purposeful, distraction-free industrial minimalism.
+
+
+PART 2: PRODUCT DISCOVERY
+-------------------------
+
+1. The What — Your Object
+A modular key organizer and smart everyday keychain—a compact, pocket-friendly anodized aluminum/matte frame that holds 2 to 6 keys in a silent folding stack alongside snap-in everyday utility modules.
+
+2. The Why — Its Purpose
+Loose keys on a traditional ring are noisy, bulky in pockets, scratch phone screens, and force you to fumble through a bunch of identical metal keys at a locked door in the dark. Worse, dropping or misplacing your keys means getting locked out of your hostel room, bike, or apartment. This organizer turns a messy bundle of metal into a quiet, slim, easy-to-find everyday tool.
+
+3. The Who — Its Audience
+College students living in hostels, daily bike/scooter commuters, remote workers, and minimalist everyday-carry (EDC) users who carry room, vehicle, and locker keys every day and want less pocket clutter and faster access.
+
+4. The Wow — Its USP
+Instead of a rigid single-purpose key holder, it combines three practical ideas in one tactile form:
+- Silent colour-coded & notch-indexed folding pivot so you can flip out the exact key you need by touch alone—even in the dark.
+- Snap-in micro-modules (such as a compact USB-C flash/SIM-pin insert or magnetic quick-release bike-key dock) so users customize what they carry without adding a second keychain.
+- A slim, replaceable passive NFC/finder module inside the spine paired with a clean companion app to ring your keys or show their last parked location on campus—no bulky plastic tracker dangling off the side.
